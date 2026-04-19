@@ -1,0 +1,11 @@
+node_modules
+dist
+.netlify
+.env
+.env.local
+*.local
+.DS_Store
+
+# Personal screenshots and utility scripts
+screenshot*_blurred.png
+blur_screenshots.py
